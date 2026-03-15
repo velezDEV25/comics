@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+  :root {
+    --color-bg: #181715;
+    --color-text-primary: #EBE7E0;
+    --color-text-muted: #8B867E;
+    --color-border: #2E2C28;
+    --color-accent: #D15336;
+  }
+
+  body {
+    background-color: theme('colors.bg');
+    color: theme('colors.text-primary');
+    font-family: theme('fontFamily.sans');
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-measure {
+    max-width: 60ch;
+  }
+}
